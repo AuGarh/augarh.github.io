@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nuthawut Leelavisedsak - .NET Backend Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  @page { size: A4; margin: 0; }
+  /* Measurements match the Canva ATS page (pdf/resume-ats.pdf before 2026-11-27) pixel for pixel at 794 px. */
+  :root { --ink: #000; --band: #383032; --title: #dfe0e0; --line: #2c2d2d; }
+  * { box-sizing: border-box; }
+  html { background: #6b6466; }
+  body {
+    margin: 0 auto; width: 210mm; min-height: 297mm; background: #fff; color: var(--ink);
+    font: 13px/17px Arimo, Arial, "Helvetica Neue", Helvetica, sans-serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  @media print { html { background: #fff; } }
+  header {
+    background: var(--band); color: #fff;
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 24px;
+    padding: 14px 36px 14px 40px;
+  }
+  h1 { margin: 11px 0 0; font-size: 26px; line-height: 30px; text-transform: uppercase; }
+  .title { margin: 2px 0 0; font-size: 15px; line-height: 18px; font-weight: bold; color: var(--title); }
+  .contact { margin: 6px 0 0; font-size: 12px; line-height: 16px; }
+  .contact a { color: inherit; text-decoration: none; }
+  /* The Canva crop of the original 240x320 photo (x 46, y 37, 117x156), done with margins so every
+     browser shows it and the JPEG is never re-encoded. */
+  .photo { width: 75px; height: 100px; overflow: hidden; flex: none; }
+  .photo img { display: block; width: 153.85px; height: 205.13px; margin: -23.72px 0 0 -29.49px; }
+  main { padding: 25px 41px 0 40px; }
+  h2 {
+    margin: 16px 0 3px; padding: 2px 10px; background: var(--band); color: #fff;
+    font-size: 14px; line-height: 18px; text-transform: uppercase;
+  }
+  h2:first-child { margin-top: 0; }
+  h3 { margin: 0 0 3px; font-size: 13px; }
+  p { margin: 0; }
+  h2:first-child + p { margin-top: -1px; }
+  h2:first-child + p + h2 { margin-top: 17px; }
+  ul { margin: 0; padding-left: 22px; }
+  /* No position:relative/absolute here: Chrome's PDF text follows paint layers, and a positioned
+     timeline moved the whole Experience block to the end of the extracted text (ATS reading order).
+     flow-root keeps the first heading's negative margin inside, so the line starts at the first dot. */
+  .timeline { display: flow-root; margin: 8px 0 18px 6px; padding-left: 15px; border-left: 1px solid var(--line); }
+  .role + .role { margin-top: 12px; }
+  .role:first-child h3 { margin-top: -5px; }
+  .role:last-child ul { margin-bottom: -2px; }
+  .role h3::before {
+    content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%;
+    background: var(--line); margin: 0 11px 0 -20px;
+  }
+  /* No text-wrap: pretty on body text: Canva wraps greedily, and pretty moved line breaks away from it. */
+  h1, h2, h3 { text-wrap: balance; }
+  @media screen and (max-width: 220mm) {
+    body { width: auto; min-height: 0; }
+    header { gap: 14px; padding: 14px 16px; }
+    .photo { zoom: 0.8; }
+    h1 { margin-top: 4px; }
+    .contact { overflow-wrap: anywhere; }
+    main { padding: 20px 16px 24px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Nuthawut Leelavisedsak</h1>
+    <p class="title">.NET Backend Developer</p>
+    <p class="contact">Bangkok, Thailand | 080-9191449 | <a href="mailto:au.garh1999@gmail.com">au.garh1999@gmail.com</a> | <a href="https://www.linkedin.com/in/nuthawut-leelavisedsak/">linkedin.com/in/nuthawut-leelavisedsak</a> | <a href="https://augarh.github.io/">augarh.github.io</a></p>
+  </div>
+  <span class="photo"><img src="photo.jpg" alt="Photo of Nuthawut Leelavisedsak"></span>
+</header>
+<main>
+  <h2>Summary</h2>
+  <p>Backend developer with six years of hands-on experience, now building .NET services for a lending platform in financial services. I also take on system analysis, turning business requirements into API specifications and technical docs, and I put AI agents to work in real engineering workflows. I design the contract before the code, document what I build, and look for repetitive work a tool can take over.</p>
+
+  <h2>Experience</h2>
+  <div class="timeline">
+    <section class="role">
+      <h3>Backend Developer (System Analysis &amp; API Design) | Ngern Tid Lor (NTL) | Nov 2025 – Present</h3>
+      <ul>
+        <li>Main contributor to the .NET/C# loan-verification service in the loan origination system (LOS): 90 of 298 commits (30%), the top share of 11 contributors</li>
+        <li>Analyse business requirements and design API specifications before implementation</li>
+        <li>Documented 32 API endpoints on Backstage (process, experience and system APIs)</li>
+        <li>Built an AI system-analysis agent end to end that replaces eight manual commands; used by 8 colleagues across 2 projects</li>
+        <li>Joined the core team building a central AI dev agent that every NTL IT team will use</li>
+        <li>Closed 430+ Jira cards across 2 projects in 13 months</li>
+        <li>Top AI user in an 8-person dev team: 53% of the team's AI time (October 2026)</li>
+      </ul>
+    </section>
+    <section class="role">
+      <h3>DevOps (6-month contract) | Thai Beverage Public Company Limited | May 2025 – Oct 2025</h3>
+      <ul>
+        <li>Developed and supported logistics and reporting services in Go</li>
+        <li>Designed system architectures and worked with automation pipelines and microservices using Kafka, Argo and Kubernetes</li>
+        <li>Collaborated in an Agile team and troubleshot production systems</li>
+      </ul>
+    </section>
+    <section class="role">
+      <h3>Full-Stack Developer | Probit Digital Co., Ltd. (Thairath Group) | Nov 2023 – May 2025</h3>
+      <ul>
+        <li>Top contributor to the asset-management system: 483 of 906 commits (53%) in 12 months</li>
+        <li>Proposed solutions and improvements to system performance</li>
+        <li>Led logistics and asset-management projects for Thairath Group</li>
+        <li>Collaborated with: Bangchak, Mae Ruay, and other Thairath projects</li>
+      </ul>
+    </section>
+    <section class="role">
+      <h3>Earlier roles | Jan 2020 – Nov 2023</h3>
+      <ul>
+        <li>Programmer, CONNEX Business Online (2023): web apps for Kasikorn Bank, Kiatnakin Bank, TMT Steel</li>
+        <li>Front-End Intern, Facgure (2022): Flask web pages and API integration for PTT OR</li>
+        <li>Website Developer, JPS Creative Innovation (2020–2021): company websites and inventory system</li>
+      </ul>
+    </section>
+  </div>
+
+  <h2>Projects</h2>
+  <h3>Au-OS: multi-agent system on Claude Code | Personal project</h3>
+  <ul>
+    <li>Designed 27 specialist AI agents with routing between them</li>
+    <li>Built hooks that enforce review and safety gates before risky actions</li>
+    <li>Integrated Jira, Google Sheets and Calendar through tools and MCP</li>
+  </ul>
+
+  <h2>Skills</h2>
+  <p>C# / .NET Core, Go, SQL, Kafka, Kubernetes, Argo, Claude Code, MCP, Backstage, Angular, Vue.js</p>
+
+  <h2>Education</h2>
+  <p>Bachelor's degree, Computer Science | Bansomdetchaopraya Rajabhat University | 2018 – 2022 | GPA 3.75</p>
+  <p>Debsirin School | 2012 – 2017 | GPA 3.64</p>
+</main>
+</body>
+</html>
