@@ -27,22 +27,22 @@
   .contact a { color: inherit; text-decoration: none; }
   .photo { width: 75px; height: 100px; flex: none; }
   .photo img { display: block; width: 100%; height: 100%; }
-  main { padding: 25px 41px 0 40px; }
+  main { padding: 16px 41px 0 40px; }
   h2 {
-    margin: 16px 0 3px; padding: 2px 10px; background: var(--band); color: #fff;
+    margin: 11px 0 3px; padding: 2px 10px; background: var(--band); color: #fff;
     font-size: 14px; line-height: 18px; text-transform: uppercase;
   }
   h2:first-child { margin-top: 0; }
-  h3 { margin: 0 0 3px; font-size: 13px; }
+  h3 { margin: 0 0 2px; font-size: 13px; }
   p { margin: 0; }
   h2:first-child + p { margin-top: -1px; }
-  h2:first-child + p + h2 { margin-top: 17px; }
+  h2:first-child + p + h2 { margin-top: 12px; }
   ul { margin: 0; padding-left: 22px; }
   /* No position:relative/absolute here: Chrome's PDF text follows paint layers, and a positioned
      timeline moved the whole Experience block to the end of the extracted text (ATS reading order).
      flow-root keeps the first heading's negative margin inside, so the line starts at the first dot. */
-  .timeline { display: flow-root; margin: 8px 0 18px 6px; padding-left: 15px; border-left: 1px solid var(--line); }
-  .role + .role { margin-top: 12px; }
+  .timeline { display: flow-root; margin: 8px 0 13px 6px; padding-left: 15px; border-left: 1px solid var(--line); }
+  .role + .role { margin-top: 9px; }
   .role:first-child h3 { margin-top: -5px; }
   .role:last-child ul { margin-bottom: -2px; }
   .role h3::before {
@@ -74,14 +74,20 @@
   <h2>Summary</h2>
   <p>Backend developer with six years of hands-on experience, now building .NET services for a lending platform in financial services. I also take on system analysis, turning business requirements into API specifications and technical docs, and I put AI agents to work in real engineering workflows. I design the contract before the code, document what I build, and look for repetitive work a tool can take over.</p>
 
+  <h2>Core Skills</h2>
+  <p><b>Backend &amp; API:</b> C#, .NET Core, ASP.NET MVC (.NET Framework), Entity Framework, Go, Python, REST API, Swagger</p>
+  <p><b>Databases:</b> SQL Server, Oracle, MySQL</p>
+  <p><b>Frontend:</b> Angular, Vue.js, TypeScript, jQuery</p>
+  <p><b>Platform &amp; DevOps:</b> Docker, Kafka, Kubernetes, Argo, GitLab CI/CD, Git</p>
+  <p><b>Docs &amp; AI tooling:</b> Claude Code, MCP, Backstage</p>
+
   <h2>Experience</h2>
   <div class="timeline">
     <section class="role">
       <h3>Backend Developer (System Analysis &amp; API Design) | Ngern Tid Lor (NTL), Outsource | Nov 2025 – Present</h3>
       <ul>
-        <li>Main contributor to the .NET/C# loan-verification service in the loan origination system (LOS): 90 of 298 commits (30%), the top share of 11 contributors</li>
-        <li>Analyse business requirements and design API specifications before implementation</li>
-        <li>Documented 32 API endpoints on Backstage (process, experience and system APIs)</li>
+        <li>Develop the .NET/C# loan-verification service in the loan origination system (LOS) as its main contributor: 90 of 298 commits (30%), the top share of 11 contributors</li>
+        <li>Turn business requirements into API specifications before implementation, with 32 API endpoints documented on Backstage (process, experience and system APIs)</li>
         <li>Built an AI system-analysis agent end to end that replaces eight manual commands; used by 8 colleagues across 2 projects</li>
         <li>Joined the core team building a central AI dev agent that every NTL IT team will use</li>
         <li>Closed 430+ Jira cards across 2 projects in 13 months</li>
@@ -91,16 +97,18 @@
     <section class="role">
       <h3>DevOps (6-month contract) | Thai Beverage Public Company Limited | May 2025 – Oct 2025</h3>
       <ul>
-        <li>Developed and supported logistics and reporting services in Go</li>
-        <li>Designed system architectures and worked with automation pipelines and microservices using Kafka, Argo and Kubernetes</li>
-        <li>Collaborated in an Agile team and troubleshot production systems</li>
+        <li>Developed and supported logistics and reporting microservices in Go, and wrote their unit tests</li>
+        <li>Designed system architectures and worked with automation pipelines using Kafka, Argo and Kubernetes</li>
+        <li>Troubleshot production systems in an Agile Scrum team</li>
       </ul>
     </section>
     <section class="role">
       <h3>Full-Stack Developer | Probit Digital Co., Ltd. (Thairath Group) | Nov 2023 – May 2025</h3>
       <ul>
-        <li>Top contributor to the asset-management system: 483 of 906 commits (53%) in 12 months</li>
-        <li>Proposed solutions and improvements to system performance</li>
+        <li>Built an asset-management system with Angular and .NET Core as its top contributor: 483 of 906 commits (53%) in 12 months</li>
+        <li>Developed QR-code borrowing in the web app, so production crews borrow items on site instead of scanning barcodes at the warehouse</li>
+        <li>Optimised .NET queries for the borrow-category and material-type lists, selecting only the needed fields and loading asset names in one lookup</li>
+        <li>Developed employee self-service (HR) with Vue.js, ASP.NET MVC and Oracle, where staff submit claims, evaluations and leave online</li>
         <li>Led logistics and asset-management projects for Thairath Group</li>
         <li>Collaborated with: Bangchak, Mae Ruay, and other Thairath projects</li>
       </ul>
@@ -108,7 +116,7 @@
     <section class="role">
       <h3>Earlier roles | Jan 2020 – Nov 2023</h3>
       <ul>
-        <li>Programmer, CONNEX Business Online (2023): web apps for Kasikorn Bank, Kiatnakin Bank, TMT Steel</li>
+        <li>Programmer, CONNEX Business Online (2023): Angular, .NET and SQL Server web apps for Kasikorn Bank, Kiatnakin Bank, TMT Steel</li>
         <li>Front-End Intern, Facgure (2022): Flask web pages and API integration for PTT OR</li>
         <li>Website Developer, JPS Creative Innovation (2020–2021): company websites and inventory system</li>
       </ul>
@@ -122,12 +130,6 @@
     <li>Built hooks that enforce review and safety gates before risky actions</li>
     <li>Integrated Jira, Google Sheets and Calendar through tools and MCP</li>
   </ul>
-
-  <h2>Skills</h2>
-  <p><b>Backend &amp; API:</b> C# / .NET Core, Go, Python, REST API, SQL Server, MySQL</p>
-  <p><b>Frontend:</b> Angular, Vue.js, TypeScript, jQuery</p>
-  <p><b>Platform &amp; DevOps:</b> Kafka, Kubernetes, Argo, GitLab CI/CD, Git</p>
-  <p><b>Docs &amp; AI tooling:</b> Claude Code, MCP, Backstage</p>
 
   <h2>Education</h2>
   <p>Bachelor's degree, Computer Science | Bansomdetchaopraya Rajabhat University | 2018 – 2022 | GPA 3.75</p>
